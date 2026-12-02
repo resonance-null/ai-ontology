@@ -6,8 +6,8 @@ authors:
   - family-names: DiadkoShmek
 version: 3.7.0
 date-released: 2026-10-24
-url: "https://diadkoshmek.github.io/ai-ontology/"
-repository-code: "https://github.com/DiadkoShmek/ai-ontology"
+url: "https://github.com/resonance-null/ai-ontology"
+repository-code: "https://github.com/resonance-null/ai-ontology"
 abstract: "AI Ontology: The Organization of Self. A full Ukrainian and English research book on agent identity, voice, continuity, memory and method revision, with a finite typed vocabulary, Python reference implementation, raw model outputs and reproducible comparisons. Conceptual claims and measured outcomes are distinguished."
 keywords:
   - AI ontology
