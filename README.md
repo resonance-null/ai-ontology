@@ -1,10 +1,10 @@
 # AI Ontology: The Organization of Self
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-dark.svg">
-  <img src="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-light.svg" alt="AI Ontology — memory, evidence and revision" width="1280">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-dark.svg">
+  <img src="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-light.svg" alt="AI Ontology — memory, evidence and revision" width="1280">
 </picture>
 
 **DiadkoShmek · Book v3.7.0 · English and Ukrainian**
@@ -13,7 +13,7 @@ A research book, proposed audit profile and executable reference for inspecting 
 
 ## Start here
 
-- **Read** · [English book](https://diadkoshmek.github.io/ai-ontology/en/) · [Українська книга](https://diadkoshmek.github.io/ai-ontology/) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf)
+- **Read** · [English book](BOOK_EN.md) · [Українська книга](BOOK_UA.md) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf)
 - **Run** · [Try the local audit](#try-it-without-a-model) · [Audit contract](protocols/continuity-audit-v1.md)
 - **Review** · [Methodological note](papers/inspectable-continuity.md) · [Claims and evidence](CLAIMS.md) · [Glossary](docs/TERMS.md)
 

@@ -1,10 +1,10 @@
 # Онтологія AI. Організація себе
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-dark.svg">
-  <img src="https://raw.githubusercontent.com/DiadkoShmek/DiadkoShmek/main/assets/identity/ontology-light.svg" alt="AI Ontology — memory, evidence and revision" width="1280">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-dark.svg">
+  <img src="https://raw.githubusercontent.com/resonance-null/ai-ontology/main/docs/assets/covers/ontology-light.svg" alt="AI Ontology — memory, evidence and revision" width="1280">
 </picture>
 
 **DiadkoShmek · Книга v3.7.0 · Українська й англійська редакції**
@@ -13,7 +13,7 @@
 
 ## Почати тут
 
-- **Читати** · [Українська книга](https://diadkoshmek.github.io/ai-ontology/) · [English book](https://diadkoshmek.github.io/ai-ontology/en/) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf)
+- **Читати** · [Українська книга](BOOK_UA.md) · [English book](BOOK_EN.md) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf)
 - **Запустити** · [Локальний аудит](#спробувати-без-моделі) · [Контракт аудиту](protocols/continuity-audit-v1.md)
 - **Перевірити** · [Методологічна стаття](papers/inspectable-continuity.uk.md) · [Твердження й докази](CLAIMS.md) · [Словник](docs/TERMS.md)
 
