@@ -62,8 +62,8 @@ path, not whether the historical effect has been remedied.
 The optional [local example](../examples/integrations/langgraph_checkpoint.py)
 executes ordinary deterministic nodes in an installed LangGraph runtime,
 collects actual `get_state_history` snapshots and writes a JSON export to stdout.
-It invokes no model. The example was exercised with LangGraph 1.0.8,
-langgraph-checkpoint 4.0.0 and langchain-core 1.2.12. These optional packages are
+It invokes no model. The example was exercised with LangGraph 1.0.10,
+langgraph-checkpoint 4.1.1 and langchain-core 1.3.3. These optional packages are
 needed to run the example, not to audit an existing export.
 
 ```sh
