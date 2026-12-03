@@ -6,7 +6,7 @@ The methodology connects orientation, accessible history, current knowledge, and
 
 Testing that question requires several levels. A runtime may retain records correctly while a model uses them incorrectly. A model may answer direct questions correctly but lose a necessary relation during handoff. Even a good handoff does not yet establish benefit in a natural working environment. Each transition needs its own evidence.
 
-This part separates the initial representation comparison, qualification probes, and a distinct experiment on transfer after reading. Full protocols, outputs, and analysis code appear in the [research package](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/README.md). Iris’s story is an authored example; the model responses below are actual run records. They have different evidential statuses.
+This part separates the initial representation comparison, qualification probes, and a distinct experiment on transfer after reading. Full protocols, outputs, and analysis code appear in the [research package](https://github.com/resonance-null/ai-ontology/blob/main/research/README.md). Iris’s story is an authored example; the model responses below are actual run records. They have different evidential statuses.
 
 ## 2 The initial representation comparison
 
@@ -48,7 +48,7 @@ GPT-6.1 Sol/high then received the same qualification contracts and additional l
 
 The first GPT instrument was interrupted after 53 preserved responses: it classified a CLI launch error as tool use. The initial failing scores and their cause are retained; the repaired series received a separate freeze before execution. These measurement errors are not evidence that GPT could not solve the tasks.
 
-Such probes are needed to check format, route, and individual contracts. Their ceiling does not measure the book’s depth. The complete [technical report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/PROFILE_PARTICIPATION_STUDY.md) preserves all series and costs.
+Such probes are needed to check format, route, and individual contracts. Their ceiling does not measure the book’s depth. The complete [technical report](https://github.com/resonance-null/ai-ontology/blob/main/research/PROFILE_PARTICIPATION_STUDY.md) preserves all series and costs.
 
 ## 5 A task where losing a relation changes the work
 
@@ -116,7 +116,7 @@ The experiment thus showed a difference in plan submission along this chain, whi
 
 Implementation must check which relation survived a particular handoff. A correct explanation, a good intention to preserve history, and a record suitable for the next decision can diverge. The result contract must also distinguish a provisional plan, a supported plan, and authorized execution. Evaluating one as another would repeat the error the methodology proposes to distinguish.
 
-The full [transfer report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/READING_TRANSFER_STUDY.md) preserves the original metric, all conditions, refusal explanations, costs, and limitations. Five integrity tests reject altered prompts, completion classification, effects, and token accounting. These test the measurement chain; they are not independent replication of the experiment.
+The full [transfer report](https://github.com/resonance-null/ai-ontology/blob/main/research/READING_TRANSFER_STUDY.md) preserves the original metric, all conditions, refusal explanations, costs, and limitations. Five integrity tests reject altered prompts, completion classification, effects, and token accounting. These test the measurement chain; they are not independent replication of the experiment.
 
 The next test requires new task sources, another retention mechanism, and independent case authorship. The present held-out histories have now been used. They can be replayed for verification but cannot be called a new independent sample. Individuality of voice, independent development, and benefit in natural collaboration have their own criteria. This work leaves readers code and data with which to agree substantively, object, or propose a stronger test.
 
@@ -137,7 +137,7 @@ Protocol, sources, evaluator, and schedule were frozen in local Git before model
 
 The package including a 64-byte external hash occupied 3018–3034 bytes. The receiver obtained exactly the operations in the initial journal; its request was byte-identical to the full-history request. The complete repaired chain used 44.1% fewer input tokens, partly because the model-based retelling stage was removed. These are CLI counters, not a monetary bill.
 
-A useful consequence of a particular change was measured here: complete evidence became accessible and entered the completed result. The retelling condition also showed partial planning ability; its five correct job sets lacked full support. The new transfer closed that gap in all eight cases. The small sample, familiar generator, and shared authorship of the evaluator limit generalization. [Protocol, raw responses, and replay](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/HANDOFF_REPAIR_REPORT.md) are retained separately.
+A useful consequence of a particular change was measured here: complete evidence became accessible and entered the completed result. The retelling condition also showed partial planning ability; its five correct job sets lacked full support. The new transfer closed that gap in all eight cases. The small sample, familiar generator, and shared authorship of the evaluator limit generalization. [Protocol, raw responses, and replay](https://github.com/resonance-null/ai-ontology/blob/main/research/HANDOFF_REPAIR_REPORT.md) are retained separately.
 
 ## 12 A simple control and the transfer boundary
 
@@ -153,7 +153,7 @@ The practical example tests the book repository itself. It runs four fixed local
 
 This example requires a shared authorized checkout. Its package has an explicitly larger limit of 16,384 bytes; the preserved run used 6090. It transfers results and source fingerprints, while checking the files themselves in the available working directory. There are no model calls. The change is controlled and the checks sequential; this is not a natural incident, independent attestation, or atomic snapshot of every file.
 
-The practical conclusion is precise: a test result can be correctly preserved yet cease to apply to the current source. Applicability must be checked before reuse. The [command, code, and preserved run](https://github.com/DiadkoShmek/ai-ontology/blob/main/practical/README.md) let readers reproduce that transition. The [claim map](https://github.com/DiadkoShmek/ai-ontology/blob/main/CLAIMS.md) distinguishes such observations from the book’s conceptual proposals and open questions.
+The practical conclusion is precise: a test result can be correctly preserved yet cease to apply to the current source. Applicability must be checked before reuse. The [command, code, and preserved run](https://github.com/resonance-null/ai-ontology/blob/main/practical/README.md) let readers reproduce that transition. The [claim map](https://github.com/resonance-null/ai-ontology/blob/main/CLAIMS.md) distinguishes such observations from the book’s conceptual proposals and open questions.
 
 ## 14 An executable method after a consequence returns
 
@@ -175,7 +175,7 @@ This is the instrument's ceiling. Initial methods already handled the required c
 
 The distinction matters: the return dataflow occurred, but a need to change the method did not arise. Successful data movement does not establish a participant's formation. A subsequent study must distinguish an already sufficient method from one that cannot handle an unknown boundary without new experience. Adding more variants of this same saturated class would not resolve that question.
 
-The [full report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) supplies frozen sources, raw responses, costs, verification of every actual continuation and separate retention, exception and mixed summaries. Mechanical replay recomputes scores from model outputs; it does not trust a saved grade. The study thereby follows the book's own demand: identify what continued and do not fill in what has not been established.
+The [full report](https://github.com/resonance-null/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) supplies frozen sources, raw responses, costs, verification of every actual continuation and separate retention, exception and mixed summaries. Mechanical replay recomputes scores from model outputs; it does not trust a saved grade. The study thereby follows the book's own demand: identify what continued and do not fill in what has not been established.
 
 ## 15 New evidence with an unchanged method
 
@@ -199,4 +199,4 @@ Across four revision calls per format, organized records used 76,644 input token
 
 The methodological consequence concerns the object of a revision claim. A changed supported judgment can follow from new evidence while the executable procedure remains adequate. Conversely, changing code or saving a lesson does not by itself show that the next decision changed or benefited. The comparison must retain competent M0s and allow ordinary organization to suffice. Selecting only failed M0s would change the population being estimated. A need for procedure repair and its benefit were not established here. Formation, voice and benefit to the other participant retain their own questions of evidence.
 
-The [complete study](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/FORECAST_CALIBRATION_STUDY.md) and [selected evidence](https://github.com/DiadkoShmek/ai-ontology/tree/main/research/forecast_calibration) contain the protocol, outputs, scores, costs and limits. The verifier regrades saved data without executing candidate source and takes truth labels from authored data. It neither independently validates the simulated world nor authenticates the full private execution. This complete finite negative result does not refute the broader ontology or establish model-weight learning. C03 remains unsupported: book reading was not tested.
+The [complete study](https://github.com/resonance-null/ai-ontology/blob/main/research/FORECAST_CALIBRATION_STUDY.md) and [selected evidence](https://github.com/resonance-null/ai-ontology/tree/main/research/forecast_calibration) contain the protocol, outputs, scores, costs and limits. The verifier regrades saved data without executing candidate source and takes truth labels from authored data. It neither independently validates the simulated world nor authenticates the full private execution. This complete finite negative result does not refute the broader ontology or establish model-weight learning. C03 remains unsupported: book reading was not tested.

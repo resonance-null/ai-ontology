@@ -20,6 +20,10 @@ for(const f of e.source_files){
  assert.deepEqual(code(read(f.path)),code(read(f.uk_source)),`English code parity: ${f.path}`);
 }
 const d=JSON.parse(read('docs/discovery.json'));
+const obsoleteBrand=/\bdiadkoshmek\b/i;
+for(const file of ['BOOK_EN.md','BOOK_UA.md','docs/llms.txt','CITATION.cff','AUTHORS.md']){
+ assert(!obsoleteBrand.test(read(file)), 'obsolete brand in '+file);
+}
 assert.equal(d.edition,meta.version);assert.equal(d.indexing_observed,false);
 assert.equal(d.plain_text_index,base+'llms.txt');
 assert.equal(d.sitemap,base+'sitemap.xml');
@@ -42,6 +46,7 @@ assert(read('docs/note/index.html').includes('not a peer-reviewed publication'))
 for(const p of d.canonical_pages){
  assert(p.url.startsWith(base),`obsolete canonical URL: ${p.url}`);
  const suffix=p.url.split('/ai-ontology/')[1];const html=read(`docs/${suffix}index.html`);
+ assert(!obsoleteBrand.test(html), 'obsolete brand in '+p.url);
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert.equal(new Set(ids).size,ids.length,`duplicate IDs: ${p.url}`);
  for(const m of html.matchAll(/href="#([^"]+)"/g))assert(ids.includes(m[1]),`missing anchor ${m[1]}: ${p.url}`);
@@ -50,6 +55,8 @@ for(const p of d.canonical_pages){
  assert(!html.includes('noindex'));
  const data=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
  assert.equal(data.url,p.url);assert.equal(data.inLanguage,p.language);
+ assert.equal(data.author.name,meta.author);
+ if(p.url===base+'note/')assert(html.includes('<meta name="citation_author" content="'+meta.author+'">'));
  if(data['@type']==='Book'){
   assert.equal(data.bookEdition,meta.version);assert.equal(data.hasPart.length,meta.parts.length);
   assert.equal((html.match(/class="part"/g)||[]).length,meta.parts.length);

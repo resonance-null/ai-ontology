@@ -32,7 +32,7 @@ Preserving the history of disagreement is particularly important. If an old summ
 
 ## 4 Event and message: a completed analysis
 
-The accompanying package includes two retrospective component analyses with exact excerpts from three versions of the author’s code. Their material and provenance are published in the [reproduction package](https://github.com/DiadkoShmek/ai-ontology/tree/v3.2.0/research/engineering_cases). Failures are injected around temporary SQLite and file operations. These are facts about executing finite checks, without running a live agent or measuring a natural error frequency.
+The accompanying package includes two retrospective component analyses with exact excerpts from three versions of the author’s code. Their material and provenance are published in the [reproduction package](https://github.com/resonance-null/ai-ontology/tree/v3.2.0/research/engineering_cases). Failures are injected around temporary SQLite and file operations. These are facts about executing finite checks, without running a live agent or measuring a natural error frequency.
 
 In the first case, an event has already been recorded in SQLite, but a failure after commit produces a `REFUSED` response. The message denies what occurred. The repaired path checks the exact record and establishes `recorded` without repeating the append. The practical meaning of an error changed: it is no longer interpreted as sufficient evidence that the event is absent.
 
@@ -42,9 +42,9 @@ The sequence supplies precise material for a conceptual conclusion: “the call 
 
 ## 5 A repair that does not become a victory for another thesis
 
-The work’s own history revealed another boundary. The [reading and transfer](https://github.com/DiadkoShmek/ai-ontology/blob/v3.2.0/research/READING_TRANSFER_STUDY.md) study did not support an advantage for the book condition in the registered chain. Ordinary preparation produced 12 of 16 submitted optimal sets; reading produced 8 of 16. Fully supported completions were zero in both. Transfer truncated the notes, and necessary exact grounds often failed to reach the next executor.
+The work’s own history revealed another boundary. The [reading and transfer](https://github.com/resonance-null/ai-ontology/blob/v3.2.0/research/READING_TRANSFER_STUDY.md) study did not support an advantage for the book condition in the registered chain. Ordinary preparation produced 12 of 16 submitted optimal sets; reading produced 8 of 16. Fully supported completions were zero in both. Transfer truncated the notes, and necessary exact grounds often failed to reach the next executor.
 
-A separate [engineering continuation](https://github.com/DiadkoShmek/ai-ontology/blob/v3.3.0/research/HANDOFF_REPAIR_REPORT.md) delivered the whole history and obtained 8 of 8 fully supported plans, versus zero through the truncated retelling. Both new conditions, however, operated without reading the book. An ordinary accessible file containing the same history supplied the same data and request. The positive result therefore concerns a specified delivery method, not an established advantage of ontological reading.
+A separate [engineering continuation](https://github.com/resonance-null/ai-ontology/blob/v3.3.0/research/HANDOFF_REPAIR_REPORT.md) delivered the whole history and obtained 8 of 8 fully supported plans, versus zero through the truncated retelling. Both new conditions, however, operated without reading the book. An ordinary accessible file containing the same history supplied the same data and request. The positive result therefore concerns a specified delivery method, not an established advantage of ontological reading.
 
 The important transition is to change the mechanism while preserving the previous conclusion’s status. Had the successful new check been credited to the first hypothesis, the work might have acquired a more persuasive image at the cost of losing the distinction between its own studies. The edition kept these conclusions separate. This editorial action can be checked against sources; its participants’ inner motivation cannot be inferred from it.
 
@@ -56,7 +56,7 @@ Construct another case. After an error, an agent receives an appropriate rule to
 
 The rule of modality does not itself demand this loss. It arose in the way the rule was applied and coordinated with other commitments. A repair must restore a visible degree of support and a usable next step while preserving appropriate caution. Removing every qualification for a “strong voice” would reopen the original error.
 
-The [technical profile qualification](https://github.com/DiadkoShmek/ai-ontology/blob/v3.4.0/research/PROFILE_PARTICIPATION_STUDY.md) did record excess abstention by one local model under the added-reading condition. But language, length and instructions changed simultaneously. These data do not establish the cause of degradation or test the disappearance of voice described here. The scenario explains a possible break; the particular cohort supplies a narrower fact.
+The [technical profile qualification](https://github.com/resonance-null/ai-ontology/blob/v3.4.0/research/PROFILE_PARTICIPATION_STUDY.md) did record excess abstention by one local model under the added-reading condition. But language, length and instructions changed simultaneously. These data do not establish the cause of degradation or test the disappearance of voice described here. The scenario explains a possible break; the particular cohort supplies a narrower fact.
 
 ## 7 Return to the consequence for another
 

@@ -1,6 +1,6 @@
 # Exact journal delivery after a lossy handoff
 
-**DiadkoShmek · Engineering follow-up · 23 October 2026**
+**Resonance Null · Engineering follow-up · 23 October 2026**
 
 An explicit transport repair completed **8/8** fully traced optimal plans,
 compared with **0/8** through model-written prefix-truncated notes. The repaired

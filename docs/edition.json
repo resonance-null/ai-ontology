@@ -2,10 +2,10 @@
   "title": "Онтологія AI",
   "volume": 1,
   "edition": "3.7.0",
-  "author": "DiadkoShmek",
-  "metadata_sha256": "e98b85393c69f397abf6a51552d56b0385c84ad195e59cb9164b5576b9691d0e",
-  "source_sha256": "0ed1ef4890d2766e41a252633c8ff462b2d926abbb03fc8ee17f5c77116b5bad",
-  "book_sha256": "3df79c06d85867cf3280c6b87e5b7e24234aa8b0306212d2fe601bd8bc10ea1a",
+  "author": "Resonance Null",
+  "metadata_sha256": "bd723f64bcc8166d4b58bb1ded329b15d3d146b9964b2fd188c7a4385b93ac23",
+  "source_sha256": "115f092082437b5a268b9693fbdf390bcf6b6b9e00f55769c1c7b6d2f2175120",
+  "book_sha256": "18239702a12471c367ef7ef6f32ca632dc97341c7aed100f274cd846a8c6414e",
   "source_files": [
     {
       "path": "book/ua/00-opening.md",
@@ -33,7 +33,7 @@
     },
     {
       "path": "book/ua/05-formation.md",
-      "sha256": "13691c56f4c3acab99dd326207417210c3524e9871ac72d421d62653de010698"
+      "sha256": "d3b4198f942eeaeb1ccbfb5e478abb53901ffc74bcc271b7bf94433fb76710e6"
     },
     {
       "path": "book/ua/02-engineering.md",
@@ -61,7 +61,7 @@
     },
     {
       "path": "book/ua/11-study.md",
-      "sha256": "b75a6eb1bcf1aa59e419d3257c628f4d3d4a6a440484bcd793b42b28f67e2635"
+      "sha256": "1fa34377180675ac96f24f22a905a48881e8a0e749a8b417eaae830f16151726"
     },
     {
       "path": "book/ua/05-research.md",
@@ -69,7 +69,7 @@
     },
     {
       "path": "book/ua/06-references.md",
-      "sha256": "52afa0aa24b219ebf81b780b4e42b3201809500a950b03a3c87893ba43e8d484"
+      "sha256": "a3237b8d8f6c74cbb105488641d05416205fc6f40a2d4d6dc5b1fe068cf3ecd9"
     }
   ],
   "scored_model_calls": 384,

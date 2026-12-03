@@ -1,6 +1,6 @@
 # Executable methods through an observed return cycle: a ceiling result
 
-**DiadkoShmek · developer-controlled study · 23 October 2026 · book v3.6.0**
+**Resonance Null · developer-controlled study · 23 October 2026 · book v3.6.0**
 
 ## 1 Question and result
 
@@ -28,7 +28,7 @@ The [protocol](closed_loop/PROTOCOL.md), generated cases, prompts, grammar,
 runtime, controller, oracle, analysis and tests were committed locally before
 scored calls at `907e304830d260e66f64f5bd949779986e6b73c7`.
 Its exact source tree is publicly available at
-[`1477065f722333756be0e9b4a5d09d4f709b68b5`](https://github.com/DiadkoShmek/ai-ontology/tree/1477065f722333756be0e9b4a5d09d4f709b68b5).
+[`1477065f722333756be0e9b4a5d09d4f709b68b5`](https://github.com/resonance-null/ai-ontology/tree/1477065f722333756be0e9b4a5d09d4f709b68b5).
 The [publication mapping](closed-loop-publication.json) explains the different
 commit metadata and identical tree. The public upload occurred later; this
 was not externally timestamped preregistration. No outcome was used to retune
@@ -234,7 +234,7 @@ fails. Do not run it in this sealed cohort. Any new inference requires a new
 registered cohort directory and a separately reviewed output guard. The offline
 analysis commands above do not invoke it and do not spend inference.
 
-Concept and research direction: DiadkoShmek. Codex substantially contributed
+Concept and research direction: Resonance Null. Codex substantially contributed
 the ontology profile, software, study design, execution, analysis and writing.
 Private Architect-Ψ council informed design and interpretation; it is peer
 advice, not independent empirical evidence. Private House conversations and

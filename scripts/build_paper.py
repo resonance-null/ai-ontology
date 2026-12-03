@@ -15,6 +15,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
 ROOT=Path(__file__).resolve().parents[1]
+META=json.loads((ROOT/'edition.json').read_text())
 for name,file in [('Study','serif.ttf'),('StudyBold','serif-bold.ttf'),('StudyItalic','serif-italic.ttf')]:
     pdfmetrics.registerFont(TTFont(name,str(ROOT/'docs/assets'/file)))
 pdfmetrics.registerFontFamily('Study',normal='Study',bold='StudyBold',italic='StudyItalic',boldItalic='StudyItalic')
@@ -29,7 +30,7 @@ def inline(s,source):
     s=escape(s)
     def link(match):
         target=unescape(match[2])
-        base='https://github.com/DiadkoShmek/ai-ontology/blob/main/'+str(source.relative_to(ROOT))
+        base='https://github.com/resonance-null/ai-ontology/blob/main/'+str(source.relative_to(ROOT))
         return '<link href="'+escape(urljoin(base,target),quote=True)+'" color="#355c75">'+match[1]+'</link>'
     s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,s)
     s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
@@ -43,7 +44,8 @@ def main():
     parser.add_argument('--output',default='docs/downloads/scoped-continuity-study-en.pdf')
     parser.add_argument('--manifest',default='docs/paper-edition.json')
     parser.add_argument('--title',default='Scoped Continuity in Agent Memory')
-    parser.add_argument('--footer',default='DiadkoShmek · Scoped continuity · Working paper, 22 October 2026')
+    parser.add_argument('--footer',default=f"{META['author']} · Scoped continuity · Working paper, 22 October 2026")
+    parser.add_argument('--edition',default=META['version'],help='Book edition cited by the study')
     args=parser.parse_args()
     source=ROOT/args.source
     figures=[]
@@ -86,12 +88,11 @@ def main():
         canvas.drawString(50,27,args.footer)
         canvas.drawRightString(A4[0]-50,27,str(doc.page));canvas.restoreState()
     SimpleDocTemplate(str(output),pagesize=A4,rightMargin=50,leftMargin=50,topMargin=43,bottomMargin=43,
-        title=args.title,author='DiadkoShmek').build(story,onFirstPage=footer,onLaterPages=footer)
+        title=args.title,author=META['author']).build(story,onFirstPage=footer,onLaterPages=footer)
     inputs=[str(source.relative_to(ROOT)),*dict.fromkeys(figures),
-        'scripts/build_paper.py','requirements.txt','docs/assets/serif.ttf',
+        'edition.json','scripts/build_paper.py','requirements.txt','docs/assets/serif.ttf',
         'docs/assets/serif-bold.ttf','docs/assets/serif-italic.ttf']
-    meta=json.loads((ROOT/'edition.json').read_text())
-    manifest={'schema':'ai-ontology-paper/1','edition':meta['version'],
+    manifest={'schema':'ai-ontology-paper/1','edition':args.edition,
         'pdf':str(output.relative_to(ROOT)),'pdf_sha256':hashlib.sha256(output.read_bytes()).hexdigest(),
         'reportlab':reportlab.Version,
         'inputs':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs}}

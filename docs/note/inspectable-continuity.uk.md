@@ -1,6 +1,6 @@
 # Тяглість, доступна перевірці: доказові відносини для тверджень про перегляд у роботі агента
 
-**DiadkoShmek · Методологічна записка 0.1 · 23 жовтня 2026 року**
+**Resonance Null · Методологічна записка 0.1 · 23 жовтня 2026 року**
 Супроводжує *AI Ontology: The Organization of Self*, книгу v3.6.0.
 [English](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.md) · [Профіль аудиту](https://github.com/resonance-null/ai-ontology/blob/main/protocols/continuity-audit-v1.md) · [Терміни](https://github.com/resonance-null/ai-ontology/blob/main/docs/TERMS.md) · [Книга](https://github.com/resonance-null/ai-ontology/blob/main/BOOK_EN.md)
 
@@ -264,14 +264,14 @@ M0 був правильним за СТАРИМ правилом, але дав
 
 ## Цитування й авторство
 
-Рекомендоване цитування: **DiadkoShmek (2026). *Inspectable Continuity: Evidence
+Рекомендоване цитування: **Resonance Null (2026). *Inspectable Continuity: Evidence
 Relations for Claims about Agent Revision*. Methodological note 0.1,
 AI Ontology repository.** Коли важлива точна відтворюваність, посилайтеся
 на перевірений коміт; надано [BibTeX](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.bib). Це
 записка під контролем розробників, а не рецензована публікація чи
 зареєстрований стандарт.
 
-DiadkoShmek задав поняттєвий напрям, дослідницькі питання й редакційний
+Resonance Null задав поняттєвий напрям, дослідницькі питання й редакційний
 задум. Codex суттєво долучився до написання тексту, програмного забезпечення,
 дизайну досліджень, виконання й аналізу. Приватна рада з Architect-Ψ внесла
 критику; вона не є незалежним емпіричним відтворенням.
