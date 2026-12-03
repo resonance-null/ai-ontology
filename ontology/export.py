@@ -25,7 +25,7 @@ def turtle():
              '@prefix dct: <http://purl.org/dc/terms/> .', '']
     lit = lambda s: json.dumps(s, ensure_ascii=False)
     def sources(spec):
-        return ', '.join('<https://github.com/DiadkoShmek/ai-ontology/blob/v' + VOCABULARY['bookVersion'] + '/' +
+        return ', '.join('<https://github.com/resonance-null/ai-ontology/blob/v' + VOCABULARY['bookVersion'] + '/' +
                          src['path'] + '> ' for src in spec['bookSources']).strip()
     for name, spec in VOCABULARY['classes'].items():
         lines.append('ao:' + name + ' a rdfs:Class ;\n  rdfs:label ' + lit(name) + ' ;\n  rdfs:comment ' +

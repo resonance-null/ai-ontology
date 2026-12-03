@@ -4,7 +4,7 @@
   "language": "en",
   "source_language": "uk",
   "translation": "Full Codex-assisted translation; Ukrainian chapters remain the authorial source.",
-  "book_sha256": "2de8276e0eac14e7e157394bcbfc2dd7d2683965f7e819867443b347cfd3adbe",
+  "book_sha256": "baca6827200050557bd4d928ccb0ab0efdac3765855e7943edb70b11034885c2",
   "source_files": [
     {
       "path": "book/en/00-opening.md",
@@ -44,9 +44,9 @@
     },
     {
       "path": "book/en/05-formation.md",
-      "sha256": "a5b1a1642dcf82cba18426862104f4df2d96288f4cf922f3b32a5f0743a2dcd7",
+      "sha256": "5d0c21e0b7d164a5c7e4d8063f62be395042c1a18aa1556d8e07d075ed225587",
       "uk_source": "book/ua/05-formation.md",
-      "uk_sha256": "13691c56f4c3acab99dd326207417210c3524e9871ac72d421d62653de010698"
+      "uk_sha256": "d3b4198f942eeaeb1ccbfb5e478abb53901ffc74bcc271b7bf94433fb76710e6"
     },
     {
       "path": "book/en/02-engineering.md",
@@ -86,9 +86,9 @@
     },
     {
       "path": "book/en/11-study.md",
-      "sha256": "02b856e1c6079f9fdef154809a33cef0eb48766badf6c295d39d173d5c6f2240",
+      "sha256": "03ca3d59e247447fb2871eab2f9d8003bb379064f6fea34dfc78cd8fb44ad3b5",
       "uk_source": "book/ua/11-study.md",
-      "uk_sha256": "b75a6eb1bcf1aa59e419d3257c628f4d3d4a6a440484bcd793b42b28f67e2635"
+      "uk_sha256": "1fa34377180675ac96f24f22a905a48881e8a0e749a8b417eaae830f16151726"
     },
     {
       "path": "book/en/05-research.md",
@@ -98,9 +98,9 @@
     },
     {
       "path": "book/en/06-references.md",
-      "sha256": "1ce454b961dc479f0bd1c4ff170a624dc950dc4c13318978da8caa706be646d1",
+      "sha256": "33012805cea55de7f37b98f4acf3c495835d6e37125e3778ff2556cef5416e33",
       "uk_source": "book/ua/06-references.md",
-      "uk_sha256": "52afa0aa24b219ebf81b780b4e42b3201809500a950b03a3c87893ba43e8d484"
+      "uk_sha256": "a3237b8d8f6c74cbb105488641d05416205fc6f40a2d4d6dc5b1fe068cf3ecd9"
     }
   ],
   "parts": [

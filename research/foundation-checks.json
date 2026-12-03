@@ -1,6 +1,6 @@
 {
   "schema": "ontology-foundation-checks/1",
-  "observed_at": "2026-10-23T17:57:51.678912+00:00",
+  "observed_at": "2026-12-03T09:39:06.355875+00:00",
   "python": "3.13.7",
   "llm_calls": 0,
   "authored_fixture": true,
@@ -28,7 +28,7 @@
       ],
       "exit_code": 0,
       "stdout": "",
-      "stderr": "----------------------------------------------------------------------\nRan 35 tests in 0.387s\n\nOK\n"
+      "stderr": "----------------------------------------------------------------------\nRan 35 tests in 0.353s\n\nOK\n"
     },
     {
       "args": [
@@ -44,7 +44,7 @@
       ],
       "exit_code": 0,
       "stdout": "",
-      "stderr": "----------------------------------------------------------------------\nRan 35 tests in 0.406s\n\nOK\n"
+      "stderr": "----------------------------------------------------------------------\nRan 35 tests in 0.321s\n\nOK\n"
     },
     {
       "args": [
@@ -57,7 +57,7 @@
       ],
       "exit_code": 0,
       "stdout": "",
-      "stderr": "----------------------------------------------------------------------\nRan 11 tests in 8.493s\n\nOK\n"
+      "stderr": "----------------------------------------------------------------------\nRan 11 tests in 7.009s\n\nOK\n"
     }
   ],
   "sources": {
@@ -65,7 +65,7 @@
     "ontology/README.md": "8158142516423cd30b3fbd580f677615a2f14458c00ea7ad5fc8b0ac318c63e6",
     "ontology/competency-questions.json": "275663b291605fcf2164d3bd53c5b3181f9d77479b42f8f303222d442edf1836",
     "ontology/context.jsonld": "cdce3391846f10fa1ee10123088ef5cddeb062c91a390a81ef337f2a1ccbc0e3",
-    "ontology/export.py": "db95806b0a576a4e02f2bd1ced77155ad49b50d2d9f00d00395dc21a98912802",
+    "ontology/export.py": "1088784ae35a7ea93e36608b5dc1e1afeeaa0734b8e69799e9f826ef4abeb743",
     "ontology/fixtures/closed-loop.json": "4c5892821dd51db2d367395d9f2fff9d08f4ca7d30b54c30de8dede97f4606fb",
     "ontology/fixtures/historical-claim-use.json": "0fdcacdab68be408d5395988d227cac89c5dc0a9bc9da09a25833c84ac1d0d2e",
     "ontology/fixtures/invalid-records.json": "c95b0c692837683489c87a161adba92e63ac5ea960970cb06c2225b7a532529a",
@@ -75,7 +75,7 @@
     "ontology/test_graph.py": "f14074ee148471b3bb9649569442b5b7090aeadf1eb1c24c449ff7aa2f579701",
     "ontology/test_runtime_adapter.py": "c84f1be706ae0d5fa479d965f5cd311f5d16c176377c894ccfd08b7468445267",
     "ontology/vocabulary.json": "d0f045261fbfa0dc5de3d62d64c486475caf72c886fa7db916f86af741bb8389",
-    "ontology/vocabulary.ttl": "1e6500ce15221d77213dc6d9a76314a5ac2a969063a82fae63bf73e63336e22c",
+    "ontology/vocabulary.ttl": "3ea0a1aac139fc5a13fe458b83244360133a5172c496babd83d2f1c4a162a4da",
     "research/closed_loop/PROTOCOL.md": "a97992f732db29b5b04ce9d2902f20f30ecaec5f13a6b5e367b3221708d60293",
     "research/closed_loop/analyze.py": "f8c3456043378220132b3c0cd1b00d4675e6cb18852f6a5d18d175b18574ad5e",
     "research/closed_loop/canary.json": "f0df8cd26deffdc70b366ba8028b9184bc1b284346f73abdad406dfdc573cce9",

@@ -2,7 +2,7 @@
 
 ## Book One. The Organization of Self
 
-**DiadkoShmek** · v3.7.0 · 2026-10-24
+**Resonance Null** · v3.7.0 · 2026-10-24
 
 English edition. A methodology for organizing agent systems: conceptual foundations, executable architecture and bounded comparative research.
 
@@ -626,7 +626,7 @@ Preserving the history of disagreement is particularly important. If an old summ
 
 ### 4 Event and message: a completed analysis
 
-The accompanying package includes two retrospective component analyses with exact excerpts from three versions of the author’s code. Their material and provenance are published in the [reproduction package](https://github.com/DiadkoShmek/ai-ontology/tree/v3.2.0/research/engineering_cases). Failures are injected around temporary SQLite and file operations. These are facts about executing finite checks, without running a live agent or measuring a natural error frequency.
+The accompanying package includes two retrospective component analyses with exact excerpts from three versions of the author’s code. Their material and provenance are published in the [reproduction package](https://github.com/resonance-null/ai-ontology/tree/v3.2.0/research/engineering_cases). Failures are injected around temporary SQLite and file operations. These are facts about executing finite checks, without running a live agent or measuring a natural error frequency.
 
 In the first case, an event has already been recorded in SQLite, but a failure after commit produces a `REFUSED` response. The message denies what occurred. The repaired path checks the exact record and establishes `recorded` without repeating the append. The practical meaning of an error changed: it is no longer interpreted as sufficient evidence that the event is absent.
 
@@ -636,9 +636,9 @@ The sequence supplies precise material for a conceptual conclusion: “the call 
 
 ### 5 A repair that does not become a victory for another thesis
 
-The work’s own history revealed another boundary. The [reading and transfer](https://github.com/DiadkoShmek/ai-ontology/blob/v3.2.0/research/READING_TRANSFER_STUDY.md) study did not support an advantage for the book condition in the registered chain. Ordinary preparation produced 12 of 16 submitted optimal sets; reading produced 8 of 16. Fully supported completions were zero in both. Transfer truncated the notes, and necessary exact grounds often failed to reach the next executor.
+The work’s own history revealed another boundary. The [reading and transfer](https://github.com/resonance-null/ai-ontology/blob/v3.2.0/research/READING_TRANSFER_STUDY.md) study did not support an advantage for the book condition in the registered chain. Ordinary preparation produced 12 of 16 submitted optimal sets; reading produced 8 of 16. Fully supported completions were zero in both. Transfer truncated the notes, and necessary exact grounds often failed to reach the next executor.
 
-A separate [engineering continuation](https://github.com/DiadkoShmek/ai-ontology/blob/v3.3.0/research/HANDOFF_REPAIR_REPORT.md) delivered the whole history and obtained 8 of 8 fully supported plans, versus zero through the truncated retelling. Both new conditions, however, operated without reading the book. An ordinary accessible file containing the same history supplied the same data and request. The positive result therefore concerns a specified delivery method, not an established advantage of ontological reading.
+A separate [engineering continuation](https://github.com/resonance-null/ai-ontology/blob/v3.3.0/research/HANDOFF_REPAIR_REPORT.md) delivered the whole history and obtained 8 of 8 fully supported plans, versus zero through the truncated retelling. Both new conditions, however, operated without reading the book. An ordinary accessible file containing the same history supplied the same data and request. The positive result therefore concerns a specified delivery method, not an established advantage of ontological reading.
 
 The important transition is to change the mechanism while preserving the previous conclusion’s status. Had the successful new check been credited to the first hypothesis, the work might have acquired a more persuasive image at the cost of losing the distinction between its own studies. The edition kept these conclusions separate. This editorial action can be checked against sources; its participants’ inner motivation cannot be inferred from it.
 
@@ -650,7 +650,7 @@ Construct another case. After an error, an agent receives an appropriate rule to
 
 The rule of modality does not itself demand this loss. It arose in the way the rule was applied and coordinated with other commitments. A repair must restore a visible degree of support and a usable next step while preserving appropriate caution. Removing every qualification for a “strong voice” would reopen the original error.
 
-The [technical profile qualification](https://github.com/DiadkoShmek/ai-ontology/blob/v3.4.0/research/PROFILE_PARTICIPATION_STUDY.md) did record excess abstention by one local model under the added-reading condition. But language, length and instructions changed simultaneously. These data do not establish the cause of degradation or test the disappearance of voice described here. The scenario explains a possible break; the particular cohort supplies a narrower fact.
+The [technical profile qualification](https://github.com/resonance-null/ai-ontology/blob/v3.4.0/research/PROFILE_PARTICIPATION_STUDY.md) did record excess abstention by one local model under the added-reading condition. But language, length and instructions changed simultaneously. These data do not establish the cause of degradation or test the disappearance of voice described here. The scenario explains a possible break; the particular cohort supplies a narrower fact.
 
 ### 7 Return to the consequence for another
 
@@ -1376,7 +1376,7 @@ The methodology connects orientation, accessible history, current knowledge, and
 
 Testing that question requires several levels. A runtime may retain records correctly while a model uses them incorrectly. A model may answer direct questions correctly but lose a necessary relation during handoff. Even a good handoff does not yet establish benefit in a natural working environment. Each transition needs its own evidence.
 
-This part separates the initial representation comparison, qualification probes, and a distinct experiment on transfer after reading. Full protocols, outputs, and analysis code appear in the [research package](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/README.md). Iris’s story is an authored example; the model responses below are actual run records. They have different evidential statuses.
+This part separates the initial representation comparison, qualification probes, and a distinct experiment on transfer after reading. Full protocols, outputs, and analysis code appear in the [research package](https://github.com/resonance-null/ai-ontology/blob/main/research/README.md). Iris’s story is an authored example; the model responses below are actual run records. They have different evidential statuses.
 
 ### 2 The initial representation comparison
 
@@ -1418,7 +1418,7 @@ GPT-6.1 Sol/high then received the same qualification contracts and additional l
 
 The first GPT instrument was interrupted after 53 preserved responses: it classified a CLI launch error as tool use. The initial failing scores and their cause are retained; the repaired series received a separate freeze before execution. These measurement errors are not evidence that GPT could not solve the tasks.
 
-Such probes are needed to check format, route, and individual contracts. Their ceiling does not measure the book’s depth. The complete [technical report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/PROFILE_PARTICIPATION_STUDY.md) preserves all series and costs.
+Such probes are needed to check format, route, and individual contracts. Their ceiling does not measure the book’s depth. The complete [technical report](https://github.com/resonance-null/ai-ontology/blob/main/research/PROFILE_PARTICIPATION_STUDY.md) preserves all series and costs.
 
 ### 5 A task where losing a relation changes the work
 
@@ -1486,7 +1486,7 @@ The experiment thus showed a difference in plan submission along this chain, whi
 
 Implementation must check which relation survived a particular handoff. A correct explanation, a good intention to preserve history, and a record suitable for the next decision can diverge. The result contract must also distinguish a provisional plan, a supported plan, and authorized execution. Evaluating one as another would repeat the error the methodology proposes to distinguish.
 
-The full [transfer report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/READING_TRANSFER_STUDY.md) preserves the original metric, all conditions, refusal explanations, costs, and limitations. Five integrity tests reject altered prompts, completion classification, effects, and token accounting. These test the measurement chain; they are not independent replication of the experiment.
+The full [transfer report](https://github.com/resonance-null/ai-ontology/blob/main/research/READING_TRANSFER_STUDY.md) preserves the original metric, all conditions, refusal explanations, costs, and limitations. Five integrity tests reject altered prompts, completion classification, effects, and token accounting. These test the measurement chain; they are not independent replication of the experiment.
 
 The next test requires new task sources, another retention mechanism, and independent case authorship. The present held-out histories have now been used. They can be replayed for verification but cannot be called a new independent sample. Individuality of voice, independent development, and benefit in natural collaboration have their own criteria. This work leaves readers code and data with which to agree substantively, object, or propose a stronger test.
 
@@ -1507,7 +1507,7 @@ Protocol, sources, evaluator, and schedule were frozen in local Git before model
 
 The package including a 64-byte external hash occupied 3018–3034 bytes. The receiver obtained exactly the operations in the initial journal; its request was byte-identical to the full-history request. The complete repaired chain used 44.1% fewer input tokens, partly because the model-based retelling stage was removed. These are CLI counters, not a monetary bill.
 
-A useful consequence of a particular change was measured here: complete evidence became accessible and entered the completed result. The retelling condition also showed partial planning ability; its five correct job sets lacked full support. The new transfer closed that gap in all eight cases. The small sample, familiar generator, and shared authorship of the evaluator limit generalization. [Protocol, raw responses, and replay](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/HANDOFF_REPAIR_REPORT.md) are retained separately.
+A useful consequence of a particular change was measured here: complete evidence became accessible and entered the completed result. The retelling condition also showed partial planning ability; its five correct job sets lacked full support. The new transfer closed that gap in all eight cases. The small sample, familiar generator, and shared authorship of the evaluator limit generalization. [Protocol, raw responses, and replay](https://github.com/resonance-null/ai-ontology/blob/main/research/HANDOFF_REPAIR_REPORT.md) are retained separately.
 
 ### 12 A simple control and the transfer boundary
 
@@ -1523,7 +1523,7 @@ The practical example tests the book repository itself. It runs four fixed local
 
 This example requires a shared authorized checkout. Its package has an explicitly larger limit of 16,384 bytes; the preserved run used 6090. It transfers results and source fingerprints, while checking the files themselves in the available working directory. There are no model calls. The change is controlled and the checks sequential; this is not a natural incident, independent attestation, or atomic snapshot of every file.
 
-The practical conclusion is precise: a test result can be correctly preserved yet cease to apply to the current source. Applicability must be checked before reuse. The [command, code, and preserved run](https://github.com/DiadkoShmek/ai-ontology/blob/main/practical/README.md) let readers reproduce that transition. The [claim map](https://github.com/DiadkoShmek/ai-ontology/blob/main/CLAIMS.md) distinguishes such observations from the book’s conceptual proposals and open questions.
+The practical conclusion is precise: a test result can be correctly preserved yet cease to apply to the current source. Applicability must be checked before reuse. The [command, code, and preserved run](https://github.com/resonance-null/ai-ontology/blob/main/practical/README.md) let readers reproduce that transition. The [claim map](https://github.com/resonance-null/ai-ontology/blob/main/CLAIMS.md) distinguishes such observations from the book’s conceptual proposals and open questions.
 
 ### 14 An executable method after a consequence returns
 
@@ -1545,7 +1545,7 @@ This is the instrument's ceiling. Initial methods already handled the required c
 
 The distinction matters: the return dataflow occurred, but a need to change the method did not arise. Successful data movement does not establish a participant's formation. A subsequent study must distinguish an already sufficient method from one that cannot handle an unknown boundary without new experience. Adding more variants of this same saturated class would not resolve that question.
 
-The [full report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) supplies frozen sources, raw responses, costs, verification of every actual continuation and separate retention, exception and mixed summaries. Mechanical replay recomputes scores from model outputs; it does not trust a saved grade. The study thereby follows the book's own demand: identify what continued and do not fill in what has not been established.
+The [full report](https://github.com/resonance-null/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) supplies frozen sources, raw responses, costs, verification of every actual continuation and separate retention, exception and mixed summaries. Mechanical replay recomputes scores from model outputs; it does not trust a saved grade. The study thereby follows the book's own demand: identify what continued and do not fill in what has not been established.
 
 ### 15 New evidence with an unchanged method
 
@@ -1569,7 +1569,7 @@ Across four revision calls per format, organized records used 76,644 input token
 
 The methodological consequence concerns the object of a revision claim. A changed supported judgment can follow from new evidence while the executable procedure remains adequate. Conversely, changing code or saving a lesson does not by itself show that the next decision changed or benefited. The comparison must retain competent M0s and allow ordinary organization to suffice. Selecting only failed M0s would change the population being estimated. A need for procedure repair and its benefit were not established here. Formation, voice and benefit to the other participant retain their own questions of evidence.
 
-The [complete study](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/FORECAST_CALIBRATION_STUDY.md) and [selected evidence](https://github.com/DiadkoShmek/ai-ontology/tree/main/research/forecast_calibration) contain the protocol, outputs, scores, costs and limits. The verifier regrades saved data without executing candidate source and takes truth labels from authored data. It neither independently validates the simulated world nor authenticates the full private execution. This complete finite negative result does not refute the broader ontology or establish model-weight learning. C03 remains unsupported: book reading was not tested.
+The [complete study](https://github.com/resonance-null/ai-ontology/blob/main/research/FORECAST_CALIBRATION_STUDY.md) and [selected evidence](https://github.com/resonance-null/ai-ontology/tree/main/research/forecast_calibration) contain the protocol, outputs, scores, costs and limits. The verifier regrades saved data without executing candidate source and takes truth labels from authored data. It neither independently validates the simulated world nor authenticates the full private execution. This complete finite negative result does not refute the broader ontology or establish model-weight learning. C03 remains unsupported: book reading was not tested.
 
 ## Part 15 Research programme
 
@@ -1759,7 +1759,7 @@ This is a selective comparison of primary sources, not a systematic review of al
 
 ### 2 What the book proposes
 
-DiadkoShmek’s authorial framing makes the organization of identity, voice, memory, relationships, and formation a common subject of engineering and substantive inquiry. This edition offers a composition of concepts, five central theses, a perspective-specific continuity contract, a transition witness, developed cases, an architectural mapping, and a research program.
+Resonance Null’s authorial framing makes the organization of identity, voice, memory, relationships, and formation a common subject of engineering and substantive inquiry. This edition offers a composition of concepts, five central theses, a perspective-specific continuity contract, a transition witness, developed cases, an architectural mapping, and a research program.
 
 Many components have predecessors in software engineering, ontologies, agent-memory research, and human collaboration. Having one’s own formulation does not establish worldwide novelty. The book claims neither priority of ideas, a completed theory, nor a general empirical effect. The composition’s usefulness remains open to comparative testing.
 
@@ -1782,7 +1782,7 @@ The table preserves differences among statuses. A definition does not become an 
 
 ### 4 Authorship of this edition
 
-**DiadkoShmek** — concept, framing, direction, and editorial requirements. His successive decisions determined the book’s subject: a general ontology, substantive and engineering depth, distinctness of voice, and the reader’s freedom to accept or reject the model.
+**Resonance Null** — concept, framing, direction, and editorial requirements. His successive decisions determined the book’s subject: a general ontology, substantive and engineering depth, distinctness of voice, and the reader’s freedom to accept or reject the model.
 
 **Codex** — substantial participation in writing; conceptual structuring, formulation of arguments, research assistance, constructed cases, demonstrator code, technical editing, and release under the author’s direction. This discloses the process; it does not claim that the author independently checked every thesis after reading the entire text.
 

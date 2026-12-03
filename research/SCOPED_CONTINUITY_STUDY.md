@@ -2,7 +2,7 @@
 
 **History, compiled context and an information-matched simple index**
 
-DiadkoShmek · Independent research · 22 October 2026
+Resonance Null · Independent research · 22 October 2026
 
 Working paper accompanying *AI Ontology. Book One: Organization of Self*, v3.3.0. Research, implementation, execution, analysis and manuscript preparation were substantially assisted by Codex under the author's direction. No independent peer review is claimed.
 
@@ -189,4 +189,4 @@ IBM Granite model family. *Granite 3.3 2B, Ollama distribution*. [Registry](http
 
 [Ollama chat API](https://docs.ollama.com/api/chat), for the local request and response interface. Backend version 0.20.3 was observed in this run.
 
-DiadkoShmek established the conceptual direction, scope and editorial requirements. Codex substantially developed the executable specification, experiment materials, analysis and prose under that direction. AI-assisted production is disclosed throughout the accompanying edition. The work is an author-published working paper; methodological review, external replication and historical priority remain open. No funding or deployment outcome is claimed.
+Resonance Null established the conceptual direction, scope and editorial requirements. Codex substantially developed the executable specification, experiment materials, analysis and prose under that direction. AI-assisted production is disclosed throughout the accompanying edition. The work is an author-published working paper; methodological review, external replication and historical priority remain open. No funding or deployment outcome is claimed.

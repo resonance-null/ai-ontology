@@ -52,7 +52,7 @@ const privacyDerivative=JSON.parse(read('research/transfer_reading/privacy-deriv
 assert.deepEqual(privacyDerivative,{
  schema:'author-privacy-derivative/1',path:'THIRD_PARTY_READING.md',
  original_sha256:'324effab5cb0575384a152520cd25506d795920b832e8f03b94f4c9c0d50859d',
- published_sha256:'11f3330fc08702d4e760307fe3f7eda9ed20f17431a2f7b9325209a879d9d4be',
+ published_sha256:'f09292a92c3613cd3373e64c8381c4b58dbc87ded302c2a1aa2a7ac6709d16c8',
  change:'Author-credit pseudonymization only; third-party attribution and license terms unchanged.'
 });
 for(const dir of ['participation_pilot','gpt_profile_pilot','gpt_profile_pilot_v2','transfer_calibration','transfer_calibration_v2','transfer_calibration_v3','transfer_reading','handoff_repair','closed_loop']){
@@ -123,9 +123,9 @@ assert(!/<script[^>]+src="https?:|<link(?=[^>]+rel="stylesheet")[^>]+href="https
 const renderInputs=paths=>paths.map(f=>fs.readFileSync(path.join(root,f)));
 const fontInputs=['docs/assets/serif.ttf','docs/assets/serif-italic.ttf','docs/assets/serif-bold.ttf'];
 const bookPdfKey=sha(Buffer.concat([Buffer.from(book),...renderInputs(['edition.json','scripts/build_pdf.py','requirements.txt',...fontInputs])])).slice(0,12);
-const transferPdfKey=sha(Buffer.concat(renderInputs(['research/READING_TRANSFER_STUDY.md','research/reading-transfer-results.png','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
-const repairPdfKey=sha(Buffer.concat(renderInputs(['research/HANDOFF_REPAIR_REPORT.md','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
-const paperPdfKey=sha(Buffer.concat(renderInputs(['research/SCOPED_CONTINUITY_STUDY.md','research/continuity-results.png','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
+const transferPdfKey=sha(Buffer.concat(renderInputs(['research/READING_TRANSFER_STUDY.md','research/reading-transfer-results.png','edition.json','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
+const repairPdfKey=sha(Buffer.concat(renderInputs(['research/HANDOFF_REPAIR_REPORT.md','edition.json','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
+const paperPdfKey=sha(Buffer.concat(renderInputs(['research/SCOPED_CONTINUITY_STUDY.md','research/continuity-results.png','edition.json','scripts/build_paper.py','requirements.txt',...fontInputs]))).slice(0,12);
 assert(html.includes(`downloads/ai-ontology-book-01-uk.pdf?v=${bookPdfKey}`),'book PDF download cache binding');
 assert(html.includes(`downloads/scoped-continuity-study-en.pdf?v=${paperPdfKey}`),'paper PDF download cache binding');
 assert(html.includes(`downloads/reading-transfer-study-en.pdf?v=${transferPdfKey}`),'transfer paper PDF download cache binding');
@@ -148,7 +148,7 @@ assert.equal(paper.schema,'ai-ontology-paper/1');
 notLaterEdition(paper.edition);
 assert(read('research/SCOPED_CONTINUITY_STUDY.md').includes(`Organization of Self*, v${paper.edition}.`),'working paper origin edition mismatch');
 const paperInputs=['research/SCOPED_CONTINUITY_STUDY.md','research/continuity-results.png',
- 'scripts/build_paper.py','requirements.txt','docs/assets/serif.ttf','docs/assets/serif-bold.ttf','docs/assets/serif-italic.ttf'];
+ 'edition.json','scripts/build_paper.py','requirements.txt','docs/assets/serif.ttf','docs/assets/serif-bold.ttf','docs/assets/serif-italic.ttf'];
 assert.deepEqual(Object.keys(paper.inputs).sort(),paperInputs.sort(),'paper input coverage mismatch');
 for(const [file,hash] of Object.entries(paper.inputs))assert.equal(sha(fs.readFileSync(path.join(root,file))),hash,`stale paper input: ${file}`);
 assert.equal(paper.pdf,'docs/downloads/scoped-continuity-study-en.pdf');
@@ -159,14 +159,14 @@ const transfer=JSON.parse(read('docs/transfer-paper-edition.json'));
 assert.equal(transfer.schema,'ai-ontology-paper/1');
 notLaterEdition(transfer.edition);
 assert.equal(transfer.pdf,'docs/downloads/reading-transfer-study-en.pdf');
-assert.deepEqual(Object.keys(transfer.inputs).sort(),['research/READING_TRANSFER_STUDY.md','research/reading-transfer-results.png','scripts/build_paper.py','requirements.txt',...fontInputs].sort());
+assert.deepEqual(Object.keys(transfer.inputs).sort(),['research/READING_TRANSFER_STUDY.md','research/reading-transfer-results.png','edition.json','scripts/build_paper.py','requirements.txt',...fontInputs].sort());
 for(const [file,hash] of Object.entries(transfer.inputs))assert.equal(sha(fs.readFileSync(path.join(root,file))),hash,`stale transfer paper input: ${file}`);
 assert.equal(sha(fs.readFileSync(path.join(root,transfer.pdf))),transfer.pdf_sha256,'transfer paper artifact hash mismatch');
 const repair=JSON.parse(read('docs/repair-paper-edition.json'));
 assert.equal(repair.schema,'ai-ontology-paper/1');
 notLaterEdition(repair.edition);
 assert.equal(repair.pdf,'docs/downloads/handoff-repair-study-en.pdf');
-assert.deepEqual(Object.keys(repair.inputs).sort(),['research/HANDOFF_REPAIR_REPORT.md','scripts/build_paper.py','requirements.txt',...fontInputs].sort());
+assert.deepEqual(Object.keys(repair.inputs).sort(),['research/HANDOFF_REPAIR_REPORT.md','edition.json','scripts/build_paper.py','requirements.txt',...fontInputs].sort());
 for(const [file,hash] of Object.entries(repair.inputs))assert.equal(sha(fs.readFileSync(path.join(root,file))),hash,`stale repair paper input: ${file}`);
 assert.equal(sha(fs.readFileSync(path.join(root,repair.pdf))),repair.pdf_sha256,'repair paper artifact hash mismatch');
 const figure=JSON.parse(read('research/reading-transfer-figure.json'));

@@ -152,6 +152,6 @@ beneficial outcome and recorded return path remain separate claims.
 
 ## Citation
 
-DiadkoShmek (2026). *Same information, revised source, unchanged forecasts*.
+Resonance Null (2026). *Same information, revised source, unchanged forecasts*.
 Supplementary calibration accompanying AI Ontology v3.6.0. Cite this study record
 separately from the book or proposed audit profile.

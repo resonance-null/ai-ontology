@@ -1,6 +1,6 @@
 # Reading-mediated transfer in agent work
 
-**DiadkoShmek · Working paper · 22 October 2026**
+**Resonance Null · Working paper · 22 October 2026**
 
 **Completed exploratory cohort: 199 captured calls, 64 participant episodes and eight full-history controls.**
 
