@@ -2,7 +2,7 @@
 
 **DiadkoShmek · Методологічна записка 0.1 · 23 жовтня 2026 року**
 Супроводжує *AI Ontology: The Organization of Self*, книгу v3.6.0.
-[English](https://github.com/DiadkoShmek/ai-ontology/blob/main/papers/inspectable-continuity.md) · [Профіль аудиту](https://github.com/DiadkoShmek/ai-ontology/blob/main/protocols/continuity-audit-v1.md) · [Терміни](https://github.com/DiadkoShmek/ai-ontology/blob/main/docs/TERMS.md) · [Книга](https://github.com/DiadkoShmek/ai-ontology/blob/main/BOOK_EN.md)
+[English](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.md) · [Профіль аудиту](https://github.com/resonance-null/ai-ontology/blob/main/protocols/continuity-audit-v1.md) · [Терміни](https://github.com/resonance-null/ai-ontology/blob/main/docs/TERMS.md) · [Книга](https://github.com/resonance-null/ai-ontology/blob/main/BOOK_EN.md)
 
 ## Анотація
 
@@ -65,7 +65,7 @@
 
 ## 3. Мінімальна модель записів
 
-Реалізований [скінченний профіль](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/README.md) визначає 18 локальних
+Реалізований [скінченний профіль](https://github.com/resonance-null/ai-ontology/blob/main/ontology/README.md) визначає 18 локальних
 класів і 34 відносини. Для питання повернення істотні записи
 `Decision`, `Effect`, `Observation`, `Assessment`, `Criterion` і `Revision`.
 `Actor`, `Session`, `Model` і `Profile` залишаються різними сутностями.
@@ -79,9 +79,9 @@
 типи полів, кінці відносин, кардинальності, скінченні обмеження й цикли
 версій. Структурно коректне твердження все одно може бути хибним.
 
-Запропоновані терміни визначено в [TERMS](https://github.com/DiadkoShmek/ai-ontology/blob/main/docs/TERMS.md); виконуваним
+Запропоновані терміни визначено в [TERMS](https://github.com/resonance-null/ai-ontology/blob/main/docs/TERMS.md); виконуваним
 контрактом формату передавання залишається
-[`vocabulary.json`](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/vocabulary.json). Коротка записка не вводить
+[`vocabulary.json`](https://github.com/resonance-null/ai-ontology/blob/main/ontology/vocabulary.json). Коротка записка не вводить
 конкуруючої схеми й не змінює зафіксованих входів досліджень.
 
 ## 4. Критерій записаного шляху повернення
@@ -102,7 +102,7 @@ Decision ─hasEffect→ Effect ←observesEffect─ Observation
 ґрунтується на такій оцінці; та окремого рішення, що приймає один із цих
 переглядів.
 
-[Профіль аудиту](https://github.com/DiadkoShmek/ai-ontology/blob/main/protocols/continuity-audit-v1.md) називає всі приєднані
+[Профіль аудиту](https://github.com/resonance-null/ai-ontology/blob/main/protocols/continuity-audit-v1.md) називає всі приєднані
 шляхи **complete** лише тоді, коли кожен має ці записані зв’язки й немає
 неприєднаних записів ефектів. Брак зв’язків або неприєднані ефекти дають
 **incomplete**. Граф без ефектів має статус **no-recorded-effects**, а не
@@ -115,11 +115,11 @@ Decision ─hasEffect→ Effect ←observesEffect─ Observation
 доказів. Узгоджена підробка може пройти перевірки записів. Тому повний шлях
 не можна подавати як доказ того, що агент навчився.
 
-Два [авторські тестові приклади](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/fixtures/) роблять розрізнення
+Два [авторські тестові приклади](https://github.com/resonance-null/ai-ontology/blob/main/ontology/fixtures/) роблять розрізнення
 доступним для перевірки. Позитивний граф містить явний шлях. Негативний
 прибирає використання перегляду й залишається структурно коректним. Жоден
 не є випробуванням моделі. Фактичний
-[адаптер середовища виконання](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/runtime_adapter.py) навмисно
+[адаптер середовища виконання](https://github.com/resonance-null/ai-ontology/blob/main/ontology/runtime_adapter.py) навмисно
 обережніший: довговічні ефекти не отримують відсутніх зв’язків між оцінкою
 та переглядом лише тому, що записка для продовження звучить рефлексивно.
 
@@ -138,7 +138,7 @@ Decision ─hasEffect→ Effect ←observesEffect─ Observation
 він **не** виводить оцінку, дозвіл або використання з порядку довільних
 журналів постачальника. Експортер фреймворку має надати ці відносини зі
 своїм походженням і межами. Додатковий
-[адаптер checkpoints LangGraph](https://github.com/DiadkoShmek/ai-ontology/blob/main/audit/README.md#native-langgraph-checkpoint-observations)
+[адаптер checkpoints LangGraph](https://github.com/resonance-null/ai-ontology/blob/main/audit/README.md#native-langgraph-checkpoint-observations)
 зберігає нативну історію станів як Спостереження, без виведених ребер. Його
 авторський детермінований приклад — локальна перевірка інтеграції з виконавцем,
 не дослід на LLM, не журнал зовнішнього користувача й не демонстрація корисного
@@ -192,14 +192,14 @@ python3 -m unittest audit.test_audit -q
 невизначеність. Основний ефект зв’язаного формату був негативним. Це
 доказ щодо випробуваного подання та контуру збереження, а не загальне
 спростування міркування з областями застосування чи доказ корисного
-становлення методу. [Звіт і межі](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/EPISTEMIC_RETURN_STUDY.md).
+становлення методу. [Звіт і межі](https://github.com/resonance-null/ai-ontology/blob/main/research/EPISTEMIC_RETURN_STUDY.md).
 
-Попередній [звіт про замкнений цикл](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md)
+Попередній [звіт про замкнений цикл](https://github.com/resonance-null/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md)
 установлює робочий скінченний контур виконання й повернення, але не може
 показати виграш від перегляду, коли початкові методи вже розв’язують набір
 перенесення.
 
-Окремий [звіт про зміну умов дозволу](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/SCOPED_CLEARANCE_STUDY.uk.md)
+Окремий [звіт про зміну умов дозволу](https://github.com/resonance-null/ai-ontology/blob/main/research/SCOPED_CLEARANCE_STUDY.uk.md)
 містить 48 оцінюваних генерацій коду та одну перевірку маршруту. Початкове
 виконання перервалося; його зареєстрований основний результат лишається null.
 Окремо сплановане офлайн-відтворення 960 епізодів перевірило незмінені програми:
@@ -267,7 +267,7 @@ M0 був правильним за СТАРИМ правилом, але дав
 Рекомендоване цитування: **DiadkoShmek (2026). *Inspectable Continuity: Evidence
 Relations for Claims about Agent Revision*. Methodological note 0.1,
 AI Ontology repository.** Коли важлива точна відтворюваність, посилайтеся
-на перевірений коміт; надано [BibTeX](https://github.com/DiadkoShmek/ai-ontology/blob/main/papers/inspectable-continuity.bib). Це
+на перевірений коміт; надано [BibTeX](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.bib). Це
 записка під контролем розробників, а не рецензована публікація чи
 зареєстрований стандарт.
 
@@ -275,5 +275,5 @@ DiadkoShmek задав поняттєвий напрям, дослідницьк
 задум. Codex суттєво долучився до написання тексту, програмного забезпечення,
 дизайну досліджень, виконання й аналізу. Приватна рада з Architect-Ψ внесла
 критику; вона не є незалежним емпіричним відтворенням.
-[Повне авторство](https://github.com/DiadkoShmek/ai-ontology/blob/main/AUTHORS.md). Умови авторського права репозиторію
+[Повне авторство](https://github.com/resonance-null/ai-ontology/blob/main/AUTHORS.md). Умови авторського права репозиторію
 залишаються чинними.

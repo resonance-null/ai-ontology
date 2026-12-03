@@ -30,7 +30,7 @@ Natural voice, self-chosen values, long-run interaction and subjective experienc
 
 Concept, scope and editorial direction: DiadkoShmek. Codex substantially contributed to writing, methodology, software, experiment execution, analysis, editing and production under the author's direction. [Contribution statement](AUTHORS.md).
 
-[Read the book](https://diadkoshmek.github.io/ai-ontology/) · [Full text](BOOK_UA.md) · [Research paper](research/SCOPED_CONTINUITY_STUDY.md) · [Data and reproduction](research/README.md) · [Technical review](REVIEW_GUIDE.md)
+[Read the book](https://resonance-null.github.io/ai-ontology/en/) · [Full text](BOOK_UA.md) · [Research paper](research/SCOPED_CONTINUITY_STUDY.md) · [Data and reproduction](research/README.md) · [Technical review](REVIEW_GUIDE.md)
 
 The text is material for analysis. Partial adoption, criticism and retaining the reader's current organization are valid outcomes.
 

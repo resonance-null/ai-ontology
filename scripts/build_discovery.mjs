@@ -3,12 +3,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {marked} from 'marked';
+import {bookSite as base, sourceRepo as repo} from './publication_urls.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const write=(f,s)=>{fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),s);};
 const meta=JSON.parse(read('edition.json')),v=JSON.parse(read('ontology/vocabulary.json'));
-const base='https://diadkoshmek.github.io/ai-ontology/';
-const repo='https://github.com/DiadkoShmek/ai-ontology';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const result=JSON.parse(read('research/closed_loop/results.json'));
 const evidenceReturn=JSON.parse(read('research/epistemic_return/results.json'));
@@ -31,7 +30,7 @@ write('docs/ontology/index.html',page('A finite ontology of situated participati
 <h2>Competency questions</h2><p>Identity, criterion assessment, observation use, lesson use, applicability, authority, objections, the recorded return path and exact claim-version use with reported consequences. Explicit source links are queried; hidden model reasoning is not inferred. The authored positive and negative fixtures remain distinct from actual model results.</p>
 <pre>python3 ontology/export.py --check\npython3 -m unittest discover -s ontology -p 'test_*.py' -q</pre><p>Python standard library only. No service or model is needed. Finite closed-record validation is not full OWL or SHACL reasoning. PROV-O mappings are limited and documented.</p><h2>Classes</h2>${terms}<h2>Relations and constraints</h2><p>The authoritative <a href="vocabulary.json">JSON profile</a> defines relation domains and ranges, fields, cardinalities and limits. See the repository for adversarial tests and the adapter to actual local SQLite readback.</p>`));
 for(const name of ['vocabulary.json','vocabulary.ttl','context.jsonld'])write(`docs/ontology/${name}`,read(`ontology/${name}`));
-const bookJson=(lang,url)=>({'@context':'https://schema.org','@type':'Book','@id':url+'#book',name:lang==='en'?'AI Ontology: The Organization of Self':'Онтологія AI. Організація себе',author:{'@type':'Person',name:'DiadkoShmek',url:'https://github.com/DiadkoShmek'},inLanguage:lang,bookEdition:meta.version,dateModified:meta.date,isAccessibleForFree:true,url,about:['AI agent continuity','agent identity','evidence provenance','method revision'],hasPart:meta.parts.map(p=>({'@type':'Chapter',name:lang==='en'?JSON.parse(read('docs/en-edition.json')).parts.find(x=>x.id===p.id).title:p.title,url:url+'#'+p.id})),sameAs:repo,copyrightHolder:{'@type':'Person',name:'DiadkoShmek'}});
+const bookJson=(lang,url)=>({'@context':'https://schema.org','@type':'Book','@id':url+'#book',name:lang==='en'?'AI Ontology: The Organization of Self':'Онтологія AI. Організація себе',author:{'@type':'Person',name:'DiadkoShmek',url:'https://github.com/resonance-null'},inLanguage:lang,bookEdition:meta.version,dateModified:meta.date,isAccessibleForFree:true,url,about:['AI agent continuity','agent identity','evidence provenance','method revision'],hasPart:meta.parts.map(p=>({'@type':'Chapter',name:lang==='en'?JSON.parse(read('docs/en-edition.json')).parts.find(x=>x.id===p.id).title:p.title,url:url+'#'+p.id})),sameAs:repo,copyrightHolder:{'@type':'Person',name:'DiadkoShmek'}});
 const noteSource=read('papers/inspectable-continuity.md');
 const publicNote=s=>s.replace(/\]\((?!https?:|#)([^)]+)\)/g,(_match,ref)=>`](${new URL(ref,repo+'/blob/main/papers/').href})`);
 const noteBody=publicNote(noteSource.replace(/^# [^\n]+\n/,''));

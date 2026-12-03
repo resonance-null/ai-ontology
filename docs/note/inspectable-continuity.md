@@ -2,7 +2,7 @@
 
 **DiadkoShmek · Methodological note 0.1 · 23 October 2026**
 Accompanies *AI Ontology: The Organization of Self*, book v3.6.0.
-[Ukrainian](https://github.com/DiadkoShmek/ai-ontology/blob/main/papers/inspectable-continuity.uk.md) · [Audit profile](https://github.com/DiadkoShmek/ai-ontology/blob/main/protocols/continuity-audit-v1.md) · [Terms](https://github.com/DiadkoShmek/ai-ontology/blob/main/docs/TERMS.md) · [Book](https://github.com/DiadkoShmek/ai-ontology/blob/main/BOOK_EN.md)
+[Ukrainian](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.uk.md) · [Audit profile](https://github.com/resonance-null/ai-ontology/blob/main/protocols/continuity-audit-v1.md) · [Terms](https://github.com/resonance-null/ai-ontology/blob/main/docs/TERMS.md) · [Book](https://github.com/resonance-null/ai-ontology/blob/main/BOOK_EN.md)
 
 ## Abstract
 
@@ -63,7 +63,7 @@ intervention. These evidence levels should remain separately reportable.
 
 ## 3. Minimal record model
 
-The implemented [finite profile](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/README.md) defines 18 local
+The implemented [finite profile](https://github.com/resonance-null/ai-ontology/blob/main/ontology/README.md) defines 18 local
 classes and 34 relations. For the return question, the relevant records are
 `Decision`, `Effect`, `Observation`, `Assessment`, `Criterion` and `Revision`.
 `Actor`, `Session`, `Model` and `Profile` remain distinct. `Authority`,
@@ -77,8 +77,8 @@ strings; the auditor does not fetch or authenticate them. The validator checks
 field types, relation endpoints, cardinalities, finite limits and version
 cycles. A structurally valid claim can still be false.
 
-The proposed terms are defined in [TERMS](https://github.com/DiadkoShmek/ai-ontology/blob/main/docs/TERMS.md); the executable wire
-contract remains [`vocabulary.json`](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/vocabulary.json). The short
+The proposed terms are defined in [TERMS](https://github.com/resonance-null/ai-ontology/blob/main/docs/TERMS.md); the executable wire
+contract remains [`vocabulary.json`](https://github.com/resonance-null/ai-ontology/blob/main/ontology/vocabulary.json). The short
 note does not introduce a competing schema or amend frozen study inputs.
 
 ## 4. Recorded return-path criterion
@@ -99,7 +99,7 @@ supported by such an observation, an accepted revision responding to that
 effect and based on such an assessment, and a distinct decision adopting one
 of those revisions.
 
-The [audit profile](https://github.com/DiadkoShmek/ai-ontology/blob/main/protocols/continuity-audit-v1.md) calls all attached paths
+The [audit profile](https://github.com/resonance-null/ai-ontology/blob/main/protocols/continuity-audit-v1.md) calls all attached paths
 **complete** only when each has these recorded links and no effect record is
 orphaned. It calls missing links or orphan effects **incomplete**. A graph with
 no effects has **no-recorded-effects**, not an automatic success or a claim
@@ -112,10 +112,10 @@ authenticated authority, hidden reasoning or causal influence. Its field
 separate evidence. A coherent forgery can pass the record checks. A complete
 path therefore cannot be advertised as proof that an agent learned.
 
-Two [authored fixtures](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/fixtures/) make the distinction inspectable.
+Two [authored fixtures](https://github.com/resonance-null/ai-ontology/blob/main/ontology/fixtures/) make the distinction inspectable.
 The positive graph contains the explicit path. The negative graph removes
 revision consumption and remains structurally valid. Neither is a model trial.
-The actual [runtime adapter](https://github.com/DiadkoShmek/ai-ontology/blob/main/ontology/runtime_adapter.py) is deliberately
+The actual [runtime adapter](https://github.com/resonance-null/ai-ontology/blob/main/ontology/runtime_adapter.py) is deliberately
 more conservative: durable effects do not acquire missing assessment-to-revision
 links merely because a carry note sounds reflective.
 
@@ -134,7 +134,7 @@ explicit node/edge records in JSONL. The JSONL adapter preserves declared
 relations; it does **not** infer an assessment, permission or use relation from
 the order of arbitrary provider logs. A framework exporter must supply those
 relations, with its own provenance and limitations. The optional
-[LangGraph checkpoint adapter](https://github.com/DiadkoShmek/ai-ontology/blob/main/audit/README.md#native-langgraph-checkpoint-observations)
+[LangGraph checkpoint adapter](https://github.com/resonance-null/ai-ontology/blob/main/audit/README.md#native-langgraph-checkpoint-observations)
 preserves native state history as Observations with no inferred edges. Its
 authored deterministic example is a local runtime-integration check, not an
 LLM study, an external user trace or a demonstration of beneficial revision.
@@ -185,13 +185,13 @@ Over-budget records were explicitly unavailable. Actual feedback changed
 source decisions; masked branches retained appropriate uncertainty. The
 primary linked-format effect was negative. This is evidence about the tested
 representation and retention pipeline, not a general refutation of scoped
-reasoning or proof of beneficial method formation. [Report and limits](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/EPISTEMIC_RETURN_STUDY.md).
+reasoning or proof of beneficial method formation. [Report and limits](https://github.com/resonance-null/ai-ontology/blob/main/research/EPISTEMIC_RETURN_STUDY.md).
 
-The earlier [closed-loop report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) establishes a
+The earlier [closed-loop report](https://github.com/resonance-null/ai-ontology/blob/main/research/CLOSED_LOOP_STUDY.md) establishes a
 working finite execution/return pipeline but cannot show revision gain when
 the initial methods already solve the transfer set.
 
-The separate [scoped-contract report](https://github.com/DiadkoShmek/ai-ontology/blob/main/research/SCOPED_CLEARANCE_STUDY.md)
+The separate [scoped-contract report](https://github.com/resonance-null/ai-ontology/blob/main/research/SCOPED_CLEARANCE_STUDY.md)
 records 48 scored source generations plus one canary. The original execution
 was interrupted and its registered primary remains null. A separately planned
 960-episode offline reproduction verified all fixed programs: M0 was OLD-correct
@@ -252,11 +252,11 @@ independent replication and standardization remain unobserved here.
 Suggested citation: **DiadkoShmek (2026). *Inspectable Continuity: Evidence
 Relations for Claims about Agent Revision*. Methodological note 0.1,
 AI Ontology repository.** Cite the commit inspected when exact reproducibility
-matters; [BibTeX](https://github.com/DiadkoShmek/ai-ontology/blob/main/papers/inspectable-continuity.bib) is supplied. This is a
+matters; [BibTeX](https://github.com/resonance-null/ai-ontology/blob/main/papers/inspectable-continuity.bib) is supplied. This is a
 developer-controlled note, not a peer-reviewed publication or registered standard.
 
 DiadkoShmek supplied the conceptual direction, research questions and editorial
 intent. Codex substantially contributed writing, software, study design,
 execution and analysis. Private Architect-Ψ council contributed criticism;
-it is not independent empirical replication. [Full authorship](https://github.com/DiadkoShmek/ai-ontology/blob/main/AUTHORS.md).
+it is not independent empirical replication. [Full authorship](https://github.com/resonance-null/ai-ontology/blob/main/AUTHORS.md).
 The repository's copyright terms remain applicable.

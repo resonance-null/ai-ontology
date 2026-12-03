@@ -8,7 +8,7 @@ Identity, voice, memory and relationships can be examined as interacting aspects
 
 ## Reading routes
 
-**Methodology:** [conceptual foundations](https://diadkoshmek.github.io/ai-ontology/#foundations) → [continuity](https://diadkoshmek.github.io/ai-ontology/#continuity) → [objections](https://diadkoshmek.github.io/ai-ontology/#cases) → [implementation method](https://diadkoshmek.github.io/ai-ontology/#method).
+**Methodology:** [conceptual foundations](https://resonance-null.github.io/ai-ontology/en/#foundations) → [continuity](https://resonance-null.github.io/ai-ontology/en/#continuity) → [objections](https://resonance-null.github.io/ai-ontology/en/#cases) → [implementation method](https://resonance-null.github.io/ai-ontology/en/#method).
 
 **Formation:** [event, lesson and judgment](book/ua/05-formation.md) → the exact historical reports linked in that part → the current claim map's C12. Distinguish the observed source repair, an authored explanatory case and a claim about a model's changed behavior. The part makes no inference from editorial continuity to general model learning.
 

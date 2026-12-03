@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { bookSite } from './publication_urls.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
@@ -112,7 +113,7 @@ for(const f of markdown){
    const localPath=m[1].split(/[?#]/,1)[0];
    assert(fs.existsSync(path.resolve(root,path.dirname(f),localPath)),`${f}: missing ${m[1]}`);
   }
-  if(m[1].startsWith('https://diadkoshmek.github.io/ai-ontology/#')){
+  if(m[1].startsWith(bookSite+'#') || m[1].startsWith(bookSite+'en/#')){
    const target=decodeURIComponent(new URL(m[1]).hash.slice(1));
    assert(ids.includes(target),`${f}: missing reader anchor ${target}`);
   }
