@@ -20,7 +20,7 @@ The author credit in `transfer_reading/THIRD_PARTY_READING.md` is a disclosed pr
 
 **Research materials · updated 24 October 2026 · accompanying book v3.7.0**
 
-[Scoped-continuity paper](SCOPED_CONTINUITY_STUDY.md) · [PDF](../docs/downloads/scoped-continuity-study-en.pdf) · [Reading-transfer paper](READING_TRANSFER_STUDY.md) · [Transfer PDF](../docs/downloads/reading-transfer-study-en.pdf) · [Book](https://diadkoshmek.github.io/ai-ontology/#study)
+[Scoped-continuity paper](SCOPED_CONTINUITY_STUDY.md) · [PDF](../docs/downloads/scoped-continuity-study-en.pdf) · [Reading-transfer paper](READING_TRANSFER_STUDY.md) · [Transfer PDF](../docs/downloads/reading-transfer-study-en.pdf) · [Book](https://resonance-null.github.io/ai-ontology/#study)
 
 For the connected methodological proposal, start with the [short note](../papers/inspectable-continuity.md)
 or its [Ukrainian counterpart](../papers/inspectable-continuity.uk.md), then inspect
