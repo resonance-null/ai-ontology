@@ -181,7 +181,7 @@ class AdapterTests(unittest.TestCase):
 
 class NativeIntegrationTests(unittest.TestCase):
     def test_actual_installed_native_execution_under_guards(self):
-        required = {"langgraph": "1.0.8", "langgraph-checkpoint": "4.0.0", "langchain-core": "1.2.12"}
+        required = {"langgraph": "1.0.10", "langgraph-checkpoint": "4.1.1", "langchain-core": "1.3.3"}
         try:
             installed = {name: importlib.metadata.version(name) for name in required}
         except importlib.metadata.PackageNotFoundError as exc:
