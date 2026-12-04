@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {marked} from 'marked';
-import {bookSite as base, sourceRepo as repo} from './publication_urls.mjs';
+import {bookSite as base, sourceRepo as repo, brandShareImage} from './publication_urls.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const write=(f,s)=>{fs.mkdirSync(path.dirname(path.join(root,f)),{recursive:true});fs.writeFileSync(path.join(root,f),s);};
@@ -41,14 +41,15 @@ const pages=[['docs/index.html',base,'uk'],['docs/en/index.html',base+'en/','en'
 for(const [file,url,lang] of pages){
  let html=read(file);
  const isBook=file==='docs/index.html'||file==='docs/en/index.html';
- if(file==='docs/index.html')html=html.replace('<div class="header-right">','<div class="header-right"><a href="en/" lang="en" hreflang="en">English</a>').replace('<div class="actions">','<div class="actions"><a href="research/">Дані й досліди ↗</a><a href="ontology/">Формальна онтологія ↗</a>');
+ if(file==='docs/index.html')html=html.replace('<div class="header-right">','<div class="header-right"><a href="en/" lang="en" hreflang="en">English</a>').replace('<div class="actions">','<div class="actions"><a href="research/" hreflang="en">Дані й досліди (англійською) ↗</a><a href="ontology/" hreflang="en">Формальна онтологія (англійською) ↗</a>');
  const title=html.match(/<title>([^<]+)<\/title>/)[1];
  const description=html.match(/<meta name="description" content="([^"]+)"/)[1];
  const alternate=isBook?`<link rel="alternate" hreflang="uk" href="${base}"><link rel="alternate" hreflang="en" href="${base}en/"><link rel="alternate" hreflang="x-default" href="${base}en/">`:'';
  const isNote=file==='docs/note/index.html';
+ const imageAlt=lang==='uk'?'Знак-відбиток і назва Resonance Null Ø':'The Resonance Null Ø wordmark and fingerprint emblem';
  const structured=isBook?bookJson(lang,url):{'@context':'https://schema.org','@type':isNote?'TechArticle':'WebPage',name:title,url,inLanguage:'en',description:description,author:{'@type':'Person',name:meta.author},isPartOf:{'@type':'WebSite',name:'AI Ontology',url:base},...(isNote?{version:'0.1',datePublished:'2026-10-23'}:{})};
  if(isNote)html=html.replace('</head>',`<meta name="citation_title" content="Inspectable Continuity: Evidence Relations for Claims about Agent Revision"><meta name="citation_author" content="${esc(meta.author)}"><meta name="citation_publication_date" content="2026/10/23"><meta name="citation_language" content="en"></head>`);
- html=html.replace('</head>',`<link rel="canonical" href="${url}">${alternate}<meta name="robots" content="index,follow"><meta property="og:type" content="${isBook?'book':'website'}"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:url" content="${url}"><meta property="og:locale" content="${lang==='en'?'en_US':'uk_UA'}"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><script type="application/ld+json">${JSON.stringify(structured).replaceAll('<','\\u003c')}</script></head>`);
+ html=html.replace('</head>',`<link rel="canonical" href="${url}">${alternate}<meta name="robots" content="index,follow"><meta property="og:type" content="${isBook?'book':'website'}"><meta property="og:title" content="${title}"><meta property="og:description" content="${description}"><meta property="og:url" content="${url}"><meta property="og:locale" content="${lang==='en'?'en_US':'uk_UA'}"><meta property="og:image" content="${brandShareImage}"><meta property="og:image:alt" content="${imageAlt}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${brandShareImage}"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${description}"><script type="application/ld+json">${JSON.stringify(structured).replaceAll('<','\\u003c')}</script></head>`);
  write(file,html);
 }
 write('docs/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(([,url])=>`<url><loc>${url}</loc><lastmod>${meta.date}</lastmod></url>`).join('\n')+'\n</urlset>\n');

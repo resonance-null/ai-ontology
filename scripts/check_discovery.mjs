@@ -3,7 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
-import {bookSite as base, sourceRepo as repo} from './publication_urls.mjs';
+import {bookSite as base, sourceRepo as repo, brandShareImage} from './publication_urls.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
@@ -53,6 +53,9 @@ for(const p of d.canonical_pages){
  assert.equal((html.match(/rel="canonical"/g)||[]).length,1);assert(html.includes(`rel="canonical" href="${p.url}"`));
  assert(html.includes(`<html lang="${p.language}"`));
  assert(!html.includes('noindex'));
+ assert(html.includes(`<meta property="og:image" content="${brandShareImage}">`));
+ assert(html.includes(`<meta name="twitter:image" content="${brandShareImage}">`));
+ assert(html.includes('<meta name="twitter:card" content="summary_large_image">'));
  const data=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
  assert.equal(data.url,p.url);assert.equal(data.inLanguage,p.language);
  assert.equal(data.author.name,meta.author);
