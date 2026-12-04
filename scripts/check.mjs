@@ -143,6 +143,27 @@ for(const [file,hash] of Object.entries(pdf.inputs))assert.equal(sha(fs.readFile
 const pdfBytes=fs.readFileSync(path.join(root,pdf.pdf));
 assert.equal(pdfBytes.subarray(0,5).toString(),'%PDF-');
 assert.equal(sha(pdfBytes),pdf.pdf_sha256,'PDF artifact hash mismatch');
+const tagged=JSON.parse(read('docs/tagged-pdf-edition.json'));
+assert.equal(tagged.schema,'ai-ontology-tagged-pdf/1');
+assert.equal(tagged.edition,meta.version);
+assert.deepEqual(Object.keys(tagged.inputs).sort(),
+ ['edition.json','scripts/build_tagged_pdfs.py','docs/assets/style.css',...fontInputs].sort());
+for(const [file,hash] of Object.entries(tagged.inputs)){
+ assert.equal(sha(fs.readFileSync(path.join(root,file))),hash,`stale tagged PDF input: ${file}`);
+}
+assert.deepEqual(Object.keys(tagged.editions).sort(),['en','uk']);
+for(const lang of ['en','uk']){
+ const artifact=tagged.editions[lang];
+ assert.equal(artifact.reader,lang==='en'?'docs/en/index.html':'docs/index.html');
+ assert.equal(artifact.pdf,`docs/downloads/ai-ontology-book-01-${lang}-tagged.pdf`);
+ const reader=read(artifact.reader);
+ assert(reader.includes(`downloads/ai-ontology-book-01-${lang}-tagged.pdf`),`missing tagged PDF link: ${lang}`);
+ assert.equal(sha(reader),artifact.reader_sha256,`stale tagged PDF reader: ${lang}`);
+ const bytes=fs.readFileSync(path.join(root,artifact.pdf));
+ assert.equal(bytes.subarray(0,5).toString(),'%PDF-');
+ assert.equal(sha(bytes),artifact.pdf_sha256,`tagged PDF artifact hash mismatch: ${lang}`);
+ assert.equal(artifact.parts,meta.parts.length,`tagged PDF part count mismatch: ${lang}`);
+}
 const paper=JSON.parse(read('docs/paper-edition.json'));
 assert.equal(paper.schema,'ai-ontology-paper/1');
 notLaterEdition(paper.edition);

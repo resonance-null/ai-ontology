@@ -1,0 +1,31 @@
+{
+  "schema": "ai-ontology-tagged-pdf/1",
+  "edition": "3.7.0",
+  "inputs": {
+    "edition.json": "bd723f64bcc8166d4b58bb1ded329b15d3d146b9964b2fd188c7a4385b93ac23",
+    "scripts/build_tagged_pdfs.py": "32d710b9e75f0615ccda54d401139ad55ce840ee54b3b35d9cd63f4d117ba2c0",
+    "docs/assets/style.css": "e59e70fbeb27eb92ceb243787d1941691a35b3707825f39c11367048e54770f3",
+    "docs/assets/serif.ttf": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab",
+    "docs/assets/serif-bold.ttf": "847b33e13925f19ff87e4d934d6b3cf7cac35ce16424f6f670e40c2f377cf2df",
+    "docs/assets/serif-italic.ttf": "1d7476da447f9455a47c41adfd6ac2b1fc1b65e660f3ea4bf36128506c7e094c"
+  },
+  "editions": {
+    "en": {
+      "reader": "docs/en/index.html",
+      "reader_sha256": "983f1b74c2ab640f924010dad92bc290142cadd28811cbed7e5f5b03897afe4b",
+      "pdf": "docs/downloads/ai-ontology-book-01-en-tagged.pdf",
+      "pdf_sha256": "9e49d9972a030e59086e5e02697f2114b16976d4410becc7dd2f15b9f9e5d2ea",
+      "pages": 170,
+      "parts": 16
+    },
+    "uk": {
+      "reader": "docs/index.html",
+      "reader_sha256": "8e9b9c5d38cb8121986f828dba1c8726585cc7b27731e09af947b59fa2dbaec4",
+      "pdf": "docs/downloads/ai-ontology-book-01-uk-tagged.pdf",
+      "pdf_sha256": "80d4814b7834b4cf8c0db8319f000fb0ae5790118328712529b70077fc7e4260",
+      "pages": 172,
+      "parts": 16
+    }
+  },
+  "chromium": "158.0.8127.107"
+}
