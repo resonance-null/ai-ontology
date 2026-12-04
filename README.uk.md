@@ -13,7 +13,7 @@
 
 ## Почати тут
 
-- **Читати** · [Читати онлайн українською](https://resonance-null.github.io/ai-ontology/) · [Український текст](BOOK_UA.md) · [English book](BOOK_EN.md) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf)
+- **Читати** · [Читати онлайн українською](https://resonance-null.github.io/ai-ontology/) · [Український текст](BOOK_UA.md) · [English book](BOOK_EN.md) · [Український PDF зі структурними тегами](docs/downloads/ai-ontology-book-01-uk-tagged.pdf) · [Tagged English PDF](docs/downloads/ai-ontology-book-01-en-tagged.pdf)
 - **Запустити** · [Локальний аудит](#спробувати-без-моделі) · [Контракт аудиту](protocols/continuity-audit-v1.md)
 - **Перевірити** · [Методологічна стаття](papers/inspectable-continuity.uk.md) · [Твердження й докази](CLAIMS.md) · [Словник](docs/TERMS.md)
 

@@ -13,7 +13,7 @@ A research book, proposed audit profile and executable reference for inspecting 
 
 ## Start here
 
-- **Read** · [Read online in English](https://resonance-null.github.io/ai-ontology/en/) · [English text](BOOK_EN.md) · [Українська книга](BOOK_UA.md) · [English PDF](docs/downloads/ai-ontology-book-01-en.pdf) · [Український PDF](docs/downloads/ai-ontology-book-01-uk.pdf)
+- **Read** · [Read online in English](https://resonance-null.github.io/ai-ontology/en/) · [English text](BOOK_EN.md) · [Українська книга](BOOK_UA.md) · [Tagged English PDF](docs/downloads/ai-ontology-book-01-en-tagged.pdf) · [Український PDF зі структурними тегами](docs/downloads/ai-ontology-book-01-uk-tagged.pdf)
 - **Run** · [Try the local audit](#try-it-without-a-model) · [Audit contract](protocols/continuity-audit-v1.md)
 - **Review** · [Methodological note](papers/inspectable-continuity.md) · [Claims and evidence](CLAIMS.md) · [Glossary](docs/TERMS.md)
 
@@ -95,6 +95,8 @@ python3 -O research/epistemic_return/analyze.py
 ```
 
 Book sources: `book/ua/`, `book/en/`; ordering: `edition.json`. Build both web editions with Node.js 22+: `npm ci --ignore-scripts`, `npm run build`, `npm run check`. [PDF build and full research instructions](research/README.md).
+
+To re-export the tagged books, run `python3 scripts/build_tagged_pdfs.py` after the web build with Playwright, pypdf, and Chromium installed. The script checks the language, structure tree, contents targets and bookmarks. The PDF layouts from the original release are also available in the web reader.
 
 ## Authorship and participation
 
